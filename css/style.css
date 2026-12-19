@@ -34,7 +34,7 @@ body{
 /* ******************************************************************************** */
 
 header .cap{
-    background: linear-gradient(to right, #4a0f98 , #b16616);
+    background: linear-gradient(to right, #4a0f98 , #ff69b4);
     display: flex;
     justify-content: center;
     align-items: center;
